@@ -4,147 +4,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Destinations</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Destinations - TravelHub</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body class="bg-gray-50">
+<body>
     <!-- Navigation -->
-    <nav class="bg-blue-600 text-white p-4">
-        <div class="container mx-auto flex justify-between items-center">
-            <h1 class="text-2xl font-bold">TravelHub</h1>
-            <ul class="flex gap-6">
-                <li><a href="../index.html" class="hover:underline">Home</a></li>
-                <li><a href="destinations.html" class="hover:underline">Destinations</a></li>
-                <li><a href="vehicles.html" class="hover:underline">Vehicles</a></li>
-                <li><a href="booking.html" class="hover:underline">Book Now</a></li>
-                <li><a href="contact.html" class="hover:underline">Contact</a></li>
+    <nav class="nav-modern">
+        <div class="nav-container">
+            <h1 class="logo">✈️ TravelHub</h1>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="vehicles.html">Vehicles</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Page Title -->
-    <section class="bg-blue-600 text-white py-12 text-center">
-        <h2 class="text-4xl font-bold">Our Destinations</h2>
-        <p class="text-xl mt-2">Explore Beautiful Places</p>
+    <section class="page-header">
+        <h2>Our Destinations</h2>
+        <p>Explore Beautiful Places in Nepal</p>
     </section>
 
     <!-- Destinations -->
-    <section class="container mx-auto py-12 px-4">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <section class="section">
+        <div class="container">
+            <h3 class="section-title">Discover Nepal</h3>
+            <p class="section-subtitle">Choose from our curated list of breathtaking destinations</p>
+            <div class="grid-2">
 
-            <!-- Mustang -->
-            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-                <img src="../assets/images/mustang.jpg" alt="Mustang"
-                    class="w-full h-56 object-cover">
-                <div class="p-6">
-                    <h3 class="text-2xl font-bold mb-4">Mustang</h3>
-                    <p class="text-gray-600 mb-4">Ancient kingdom with beautiful mountains and monasteries</p>
-                    <div class="mb-4 bg-gray-50 p-4 rounded">
-                        <p><strong>Duration:</strong> 7-10 days</p>
-                        <p><strong>Best Season:</strong> March to November</p>
-                        <p class="text-blue-600 font-bold text-lg mt-2">Starting from Rs. 50,000</p>
+                <!-- Mustang -->
+                <div class="card">
+                    <img src="../assets/images/mustang.jpg" alt="Mustang" class="card-image" style="height: 240px;">
+                    <div class="card-content">
+                        <span class="badge badge-primary" style="margin-bottom: 0.75rem;">Most Popular</span>
+                        <h3 class="card-title" style="font-size: 1.5rem;">Mustang</h3>
+                        <p class="card-text" style="margin-bottom: 1rem;">Ancient kingdom with beautiful mountains and
+                            monasteries</p>
+                        <div class="price-tag">
+                            <p style="margin: 0; color: var(--gray-600);"><strong>Duration:</strong> 7-10 days</p>
+                            <p style="margin: 0.25rem 0; color: var(--gray-600);"><strong>Best Season:</strong> March to
+                                November</p>
+                            <p class="price" style="margin-top: 0.5rem;">Starting from Rs. 50,000</p>
+                        </div>
+                        <h4 style="font-weight: 600; margin: 1rem 0 0.5rem; color: var(--dark);">Places to Visit:</h4>
+                        <ul class="feature-list" style="margin-bottom: 1.25rem;">
+                            <li>Jomsom</li>
+                            <li>Kagbeni</li>
+                            <li>Lo Manthang</li>
+                            <li>Muktinath Temple</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-primary btn-full">Book This Trip</a>
                     </div>
-                    <h4 class="font-bold mb-2">Places to Visit:</h4>
-                    <ul class="mb-4 text-gray-600">
-                        <li>• Jomsom</li>
-                        <li>• Kagbeni</li>
-                        <li>• Lo Manthang</li>
-                        <li>• Muktinath Temple</li>
-                    </ul>
-                    <a href="booking.html"
-                        class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 inline-block">
-                        Book Now
-                    </a>
                 </div>
-            </div>
 
-            <!-- Manang -->
-            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-                <img src="../assets/images/manang.jpg" alt="Manang"
-                    class="w-full h-56 object-cover">
-                <div class="p-6">
-                    <h3 class="text-2xl font-bold mb-4">Manang</h3>
-                    <p class="text-gray-600 mb-4">High altitude valley with stunning views</p>
-                    <div class="mb-4 bg-gray-50 p-4 rounded">
-                        <p><strong>Duration:</strong> 5-7 days</p>
-                        <p><strong>Best Season:</strong> April to October</p>
-                        <p class="text-blue-600 font-bold text-lg mt-2">Starting from Rs. 40,000</p>
+                <!-- Manang -->
+                <div class="card">
+                    <img src="../assets/images/manang.jpg" alt="Manang" class="card-image" style="height: 240px;">
+                    <div class="card-content">
+                        <span class="badge badge-success" style="margin-bottom: 0.75rem;">Adventure</span>
+                        <h3 class="card-title" style="font-size: 1.5rem;">Manang</h3>
+                        <p class="card-text" style="margin-bottom: 1rem;">High altitude valley with stunning views</p>
+                        <div class="price-tag">
+                            <p style="margin: 0; color: var(--gray-600);"><strong>Duration:</strong> 5-7 days</p>
+                            <p style="margin: 0.25rem 0; color: var(--gray-600);"><strong>Best Season:</strong> April to
+                                October</p>
+                            <p class="price" style="margin-top: 0.5rem;">Starting from Rs. 40,000</p>
+                        </div>
+                        <h4 style="font-weight: 600; margin: 1rem 0 0.5rem; color: var(--dark);">Places to Visit:</h4>
+                        <ul class="feature-list" style="margin-bottom: 1.25rem;">
+                            <li>Manang Village</li>
+                            <li>Ice Lake</li>
+                            <li>Gangapurna Lake</li>
+                            <li>Thorong La Pass</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-primary btn-full">Book This Trip</a>
                     </div>
-                    <h4 class="font-bold mb-2">Places to Visit:</h4>
-                    <ul class="mb-4 text-gray-600">
-                        <li>• Manang Village</li>
-                        <li>• Ice Lake</li>
-                        <li>• Gangapurna Lake</li>
-                        <li>• Thorong La Pass</li>
-                    </ul>
-                    <a href="booking.html"
-                        class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 inline-block">
-                        Book Now
-                    </a>
                 </div>
-            </div>
 
-            <!-- Langtang -->
-            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-                <img src="../assets/images/langtang.jpg" alt="Langtang"
-                    class="w-full h-56 object-cover">
-                <div class="p-6">
-                    <h3 class="text-2xl font-bold mb-4">Langtang</h3>
-                    <p class="text-gray-600 mb-4">Close to Kathmandu, beautiful valley</p>
-                    <div class="mb-4 bg-gray-50 p-4 rounded">
-                        <p><strong>Duration:</strong> 4-6 days</p>
-                        <p><strong>Best Season:</strong> March to May, September to November</p>
-                        <p class="text-blue-600 font-bold text-lg mt-2">Starting from Rs. 30,000</p>
+                <!-- Langtang -->
+                <div class="card">
+                    <img src="../assets/images/langtang.jpg" alt="Langtang" class="card-image" style="height: 240px;">
+                    <div class="card-content">
+                        <span class="badge badge-primary" style="margin-bottom: 0.75rem;">Near Kathmandu</span>
+                        <h3 class="card-title" style="font-size: 1.5rem;">Langtang</h3>
+                        <p class="card-text" style="margin-bottom: 1rem;">Close to Kathmandu, beautiful valley</p>
+                        <div class="price-tag">
+                            <p style="margin: 0; color: var(--gray-600);"><strong>Duration:</strong> 4-6 days</p>
+                            <p style="margin: 0.25rem 0; color: var(--gray-600);"><strong>Best Season:</strong> March to
+                                May, Sept to Nov</p>
+                            <p class="price" style="margin-top: 0.5rem;">Starting from Rs. 30,000</p>
+                        </div>
+                        <h4 style="font-weight: 600; margin: 1rem 0 0.5rem; color: var(--dark);">Places to Visit:</h4>
+                        <ul class="feature-list" style="margin-bottom: 1.25rem;">
+                            <li>Langtang Village</li>
+                            <li>Kyanjin Gompa</li>
+                            <li>Gosaikunda Lake</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-primary btn-full">Book This Trip</a>
                     </div>
-                    <h4 class="font-bold mb-2">Places to Visit:</h4>
-                    <ul class="mb-4 text-gray-600">
-                        <li>• Langtang Village</li>
-                        <li>• Kyanjin Gompa</li>
-                        <li>• Gosaikunda Lake</li>
-                    </ul>
-                    <a href="booking.html"
-                        class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 inline-block">
-                        Book Now
-                    </a>
                 </div>
-            </div>
 
-            <!-- Pokhara -->
-            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-                <img src="../assets/images/pokhara.jpg" alt="Pokhara"
-                    class="w-full h-56 object-cover">
-                <div class="p-6">
-                    <h3 class="text-2xl font-bold mb-4">Pokhara</h3>
-                    <p class="text-gray-600 mb-4">City of lakes with mountain views</p>
-                    <div class="mb-4 bg-gray-50 p-4 rounded">
-                        <p><strong>Duration:</strong> 2-3 days</p>
-                        <p><strong>Best Season:</strong> All year</p>
-                        <p class="text-blue-600 font-bold text-lg mt-2">Starting from Rs. 15,000</p>
+                <!-- Pokhara -->
+                <div class="card">
+                    <img src="../assets/images/pokhara.jpg" alt="Pokhara" class="card-image" style="height: 240px;">
+                    <div class="card-content">
+                        <span class="badge badge-success" style="margin-bottom: 0.75rem;">Year Round</span>
+                        <h3 class="card-title" style="font-size: 1.5rem;">Pokhara</h3>
+                        <p class="card-text" style="margin-bottom: 1rem;">City of lakes with mountain views</p>
+                        <div class="price-tag">
+                            <p style="margin: 0; color: var(--gray-600);"><strong>Duration:</strong> 2-3 days</p>
+                            <p style="margin: 0.25rem 0; color: var(--gray-600);"><strong>Best Season:</strong> All year
+                            </p>
+                            <p class="price" style="margin-top: 0.5rem;">Starting from Rs. 15,000</p>
+                        </div>
+                        <h4 style="font-weight: 600; margin: 1rem 0 0.5rem; color: var(--dark);">Places to Visit:</h4>
+                        <ul class="feature-list" style="margin-bottom: 1.25rem;">
+                            <li>Phewa Lake</li>
+                            <li>Sarangkot</li>
+                            <li>World Peace Pagoda</li>
+                            <li>Devi's Fall</li>
+                        </ul>
+                        <a href="booking.html" class="btn btn-primary btn-full">Book This Trip</a>
                     </div>
-                    <h4 class="font-bold mb-2">Places to Visit:</h4>
-                    <ul class="mb-4 text-gray-600">
-                        <li>• Phewa Lake</li>
-                        <li>• Sarangkot</li>
-                        <li>• World Peace Pagoda</li>
-                        <li>• Devi's Fall</li>
-                    </ul>
-                    <a href="booking.html"
-                        class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 inline-block">
-                        Book Now
-                    </a>
                 </div>
-            </div>
 
+            </div>
         </div>
     </section>
 
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h3>Can't Find Your Destination?</h3>
+        <p>Contact us for custom trips to any location in Nepal</p>
+        <a href="contact.html" class="cta-button">Contact Us →</a>
+    </section>
+
     <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-8 mt-12">
-        <div class="container mx-auto px-4 text-center">
-            <p class="mb-2">TravelHub &copy; 2026. All rights reserved.</p>
-            <p class="text-gray-400">Lakeside, Pokhara, Nepal | Phone: +977 9800000000</p>
+    <footer class="footer-modern">
+        <div class="footer-content">
+            <div class="footer-brand">✈️ TravelHub</div>
+            <p>Lakeside, Pokhara, Nepal</p>
+            <p>Phone: +977 9800000000</p>
+            <div class="footer-divider"></div>
+            <p class="footer-copyright">© 2026 TravelHub. All rights reserved.</p>
         </div>
     </footer>
 </body>

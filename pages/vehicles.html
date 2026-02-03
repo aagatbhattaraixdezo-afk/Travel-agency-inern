@@ -4,112 +4,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Vehicles</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Our Vehicles - TravelHub</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body class="bg-gray-50">
+<body>
     <!-- Navigation -->
-    <nav class="bg-blue-600 text-white p-4">
-        <div class="container mx-auto flex justify-between items-center">
-            <h1 class="text-2xl font-bold">TravelHub</h1>
-            <ul class="flex gap-6">
-                <li><a href="../index.html" class="hover:underline">Home</a></li>
-                <li><a href="destinations.html" class="hover:underline">Destinations</a></li>
-                <li><a href="vehicles.html" class="hover:underline">Vehicles</a></li>
-                <li><a href="booking.html" class="hover:underline">Book Now</a></li>
-                <li><a href="contact.html" class="hover:underline">Contact</a></li>
+    <nav class="nav-modern">
+        <div class="nav-container">
+            <h1 class="logo">✈️ TravelHub</h1>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="vehicles.html">Vehicles</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Page Title -->
-    <section class="bg-blue-600 text-white py-12 text-center">
-        <h2 class="text-4xl font-bold">Our Vehicles</h2>
-        <p class="text-xl mt-2">Safe and Comfortable Transport</p>
+    <section class="page-header">
+        <h2>Our Vehicles</h2>
+        <p>Safe and Comfortable Transport for Your Journey</p>
     </section>
 
     <!-- Vehicles Section -->
-    <section class="container mx-auto py-12 px-4">
-        <h3 class="text-3xl font-bold mb-8">Choose Your Ride</h3>
+    <section class="section">
+        <div class="container">
+            <h3 class="section-title">Choose Your Ride</h3>
+            <p class="section-subtitle">We offer a variety of well-maintained vehicles for all terrains</p>
 
-        <!-- Jeeps -->
-        <div class="mb-12">
-            <h4 class="text-2xl font-bold mb-4">Jeeps</h4>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-                    <img src="../assets/images/jeep-4x4.jpg" alt="4x4 Jeep"
-                        class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h5 class="text-xl font-bold mb-2">4x4 Jeep</h5>
-                        <p class="text-gray-600 mb-4">Perfect for mountain roads</p>
-                        <ul class="mb-4">
-                            <li>✓ 5 Seats</li>
-                            <li>✓ AC Available</li>
-                            <li>✓ Good for rough roads</li>
-                        </ul>
-                        <p class="font-bold text-blue-600 text-xl">Rs. 8000/day</p>
+            <!-- Jeeps -->
+            <div style="margin-bottom: 3rem;">
+                <h4 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--dark);">🚙 Jeeps
+                </h4>
+                <div class="grid-2">
+                    <div class="card">
+                        <img src="../assets/images/jeep-4x4.jpg" alt="4x4 Jeep" class="card-image"
+                            style="height: 220px;">
+                        <div class="card-content">
+                            <span class="badge badge-primary" style="margin-bottom: 0.75rem;">Most Popular</span>
+                            <h5 class="card-title" style="font-size: 1.35rem;">4x4 Jeep</h5>
+                            <p class="card-text" style="margin-bottom: 1rem;">Perfect for mountain roads and rugged
+                                terrain</p>
+                            <ul class="feature-list">
+                                <li>5 Comfortable Seats</li>
+                                <li>AC Available</li>
+                                <li>Best for rough roads</li>
+                            </ul>
+                            <div class="price-tag">
+                                <span class="price">Rs. 8,000</span>
+                                <span style="color: var(--gray-500);"> / day</span>
+                            </div>
+                            <a href="booking.html" class="btn btn-primary btn-full">Book This Vehicle</a>
+                        </div>
                     </div>
-                </div>
-                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-                    <img src="../assets/images/jeep-mahindra.jpg" alt="Mahindra Jeep"
-                        class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h5 class="text-xl font-bold mb-2">Mahindra Jeep</h5>
-                        <p class="text-gray-600 mb-4">Strong and reliable</p>
-                        <ul class="mb-4">
-                            <li>✓ 7 Seats</li>
-                            <li>✓ Off-road ready</li>
-                            <li>✓ Experienced driver</li>
-                        </ul>
-                        <p class="font-bold text-blue-600 text-xl">Rs. 9000/day</p>
+                    <div class="card">
+                        <img src="../assets/images/jeep-mahindra.jpg" alt="Mahindra Jeep" class="card-image"
+                            style="height: 220px;">
+                        <div class="card-content">
+                            <span class="badge badge-success" style="margin-bottom: 0.75rem;">Off-Road Ready</span>
+                            <h5 class="card-title" style="font-size: 1.35rem;">Mahindra Jeep</h5>
+                            <p class="card-text" style="margin-bottom: 1rem;">Strong and reliable for any adventure</p>
+                            <ul class="feature-list">
+                                <li>7 Spacious Seats</li>
+                                <li>Off-road ready</li>
+                                <li>Experienced driver included</li>
+                            </ul>
+                            <div class="price-tag">
+                                <span class="price">Rs. 9,000</span>
+                                <span style="color: var(--gray-500);"> / day</span>
+                            </div>
+                            <a href="booking.html" class="btn btn-primary btn-full">Book This Vehicle</a>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- Vans -->
-        <div class="mb-12">
-            <h4 class="text-2xl font-bold mb-4">Vans</h4>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-                    <img src="../assets/images/van-hiace.jpg" alt="Hiace Van"
-                        class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h5 class="text-xl font-bold mb-2">Hiace Van</h5>
-                        <p class="text-gray-600 mb-4">Best for groups</p>
-                        <ul class="mb-4">
-                            <li>✓ 12 Seats</li>
-                            <li>✓ AC Available</li>
-                            <li>✓ Spacious</li>
-                        </ul>
-                        <p class="font-bold text-blue-600 text-xl">Rs. 12000/day</p>
+            <!-- Vans -->
+            <div style="margin-bottom: 3rem;">
+                <h4 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--dark);">🚐 Vans</h4>
+                <div class="grid-2">
+                    <div class="card">
+                        <img src="../assets/images/van-hiace.jpg" alt="Hiace Van" class="card-image"
+                            style="height: 220px;">
+                        <div class="card-content">
+                            <span class="badge badge-primary" style="margin-bottom: 0.75rem;">Best for Groups</span>
+                            <h5 class="card-title" style="font-size: 1.35rem;">Hiace Van</h5>
+                            <p class="card-text" style="margin-bottom: 1rem;">Ideal for group travel and family trips
+                            </p>
+                            <ul class="feature-list">
+                                <li>12 Comfortable Seats</li>
+                                <li>AC Available</li>
+                                <li>Spacious interior</li>
+                            </ul>
+                            <div class="price-tag">
+                                <span class="price">Rs. 12,000</span>
+                                <span style="color: var(--gray-500);"> / day</span>
+                            </div>
+                            <a href="booking.html" class="btn btn-primary btn-full">Book This Vehicle</a>
+                        </div>
                     </div>
-                </div>
-                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-                    <img src="../assets/images/van-traveler.jpg" alt="Traveler Van"
-                        class="w-full h-48 object-cover">
-                    <div class="p-6">
-                        <h5 class="text-xl font-bold mb-2">Traveler Van</h5>
-                        <p class="text-gray-600 mb-4">Comfortable long trips</p>
-                        <ul class="mb-4">
-                            <li>✓ 15 Seats</li>
-                            <li>✓ AC Available</li>
-                            <li>✓ Extra luggage space</li>
-                        </ul>
-                        <p class="font-bold text-blue-600 text-xl">Rs. 15000/day</p>
+                    <div class="card">
+                        <img src="../assets/images/van-traveler.jpg" alt="Traveler Van" class="card-image"
+                            style="height: 220px;">
+                        <div class="card-content">
+                            <span class="badge badge-success" style="margin-bottom: 0.75rem;">Long Distance</span>
+                            <h5 class="card-title" style="font-size: 1.35rem;">Traveler Van</h5>
+                            <p class="card-text" style="margin-bottom: 1rem;">Comfortable for long trips and tours</p>
+                            <ul class="feature-list">
+                                <li>15 Seats Capacity</li>
+                                <li>AC Available</li>
+                                <li>Extra luggage space</li>
+                            </ul>
+                            <div class="price-tag">
+                                <span class="price">Rs. 15,000</span>
+                                <span style="color: var(--gray-500);"> / day</span>
+                            </div>
+                            <a href="booking.html" class="btn btn-primary btn-full">Book This Vehicle</a>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h3>Need a Custom Vehicle?</h3>
+        <p>Contact us for special requirements and group bookings</p>
+        <a href="contact.html" class="cta-button">Contact Us →</a>
+    </section>
+
     <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-8 mt-12">
-        <div class="container mx-auto px-4 text-center">
-            <p class="mb-2">TravelHub &copy; 2026. All rights reserved.</p>
-            <p class="text-gray-400">Thamel, Kathmandu, Nepal | Phone: +977 9800000000</p>
+    <footer class="footer-modern">
+        <div class="footer-content">
+            <div class="footer-brand">✈️ TravelHub</div>
+            <p>Lakeside, Pokhara, Nepal</p>
+            <p>Phone: +977 9800000000</p>
+            <div class="footer-divider"></div>
+            <p class="footer-copyright">© 2026 TravelHub. All rights reserved.</p>
         </div>
     </footer>
 </body>

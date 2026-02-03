@@ -4,132 +4,321 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel Agency - Home</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>TravelHub - Nepal Adventure Travel</title>
+    <link rel="stylesheet" href="css/style-new.css">
 </head>
 
 <body>
     <!-- Navigation -->
-    <nav style="background-color: #2563eb; color: white; padding: 15px;">
-        <div
-            style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
-            <h1 style="font-size: 24px;">TravelHub</h1>
-            <ul style="list-style: none; display: flex; gap: 30px;">
-                <li><a href="index.html" style="color: white; text-decoration: none;">Home</a></li>
-                <li><a href="pages/destinations.html" style="color: white; text-decoration: none;">Destinations</a></li>
-                <li><a href="pages/vehicles.html" style="color: white; text-decoration: none;">Vehicles</a></li>
-                <li><a href="pages/booking.html" style="color: white; text-decoration: none;">Book Now</a></li>
-                <li><a href="pages/contact.html" style="color: white; text-decoration: none;">Contact</a></li>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">✈️ TravelHub</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#vehicles">Vehicles</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero-section"
-        style="background-image: url('assets/images/hero-mountains.jpg');">
-        <div class="hero-overlay">
-            <h2>Explore the Mountains of Nepal</h2>
-            <p>Your adventure starts here</p>
-            <a href="pages/booking.html" class="hero-button">Start Exploring</a>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>🏔️ Explore the Himalayas of Nepal</h1>
+            <p>Trek through stunning mountain trails • Book comfortable jeep rides • Experience local culture</p>
+            <div class="hero-buttons">
+                <a href="#destinations" class="btn btn-primary">Explore Destinations →</a>
+                <a href="#vehicles" class="btn btn-secondary">View Jeeps & Vans</a>
+            </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section style="padding: 50px 20px; text-align: center;">
-        <h3 style="font-size: 28px; margin-bottom: 15px;">Welcome to TravelHub</h3>
-        <p style="color: #666; font-size: 18px; max-width: 800px; margin: 0 auto;">We provide safe and comfortable
-            transportation to explore the beautiful mountains of Nepal. Our jeeps and vans are ready to take you on an
-            unforgettable journey.</p>
-    </section>
-
-    <!-- Featured Destinations -->
-    <section style="background-color: #f5f5f5; padding: 50px 20px;">
-        <h3 style="text-align: center; font-size: 28px; margin-bottom: 30px;">Popular Destinations</h3>
-        <div class="destination-grid">
-
-            <!-- Mustang -->
-            <div class="destination-box">
-                <img src="assets/images/mustang.jpg" alt="Mustang"
-                    style="width: 100%; height: 200px; object-fit: cover;">
-                <div style="padding: 20px;">
-                    <h4 style="font-size: 20px; margin-bottom: 10px;">Mustang</h4>
-                    <p style="color: #666; margin-bottom: 15px;">Ancient kingdom with beautiful mountains</p>
-                    <a href="pages/destinations.html"
-                        style="color: #2563eb; font-weight: bold; text-decoration: none;">Learn More →</a>
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2>Why Choose TravelHub?</h2>
+            <p class="subtitle">Your trusted partner for Himalayan adventures. Premium jeep rentals and guided treks.
+            </p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🚙</div>
+                    <h3>Jeep & Van Rentals</h3>
+                    <p>Modern 4WD jeeps and spacious vans for mountain terrain. Perfect for group travel.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🥾</div>
+                    <h3>Trekking Packages</h3>
+                    <p>Guided treks to Everest Base Camp, Annapurna Circuit, and more. Equipment included.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Safe & Reliable</h3>
+                    <p>Licensed drivers, insured vehicles, and 24/7 customer support for your peace of mind.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🗺️</div>
+                    <h3>Expert Local Guides</h3>
+                    <p>Experienced guides with deep knowledge of trails, culture, and hidden gems of Nepal.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⭐</div>
+                    <h3>Best Value</h3>
+                    <p>Transparent pricing with no hidden fees. Get the best rates for premium services.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📞</div>
+                    <h3>Easy Booking</h3>
+                    <p>Book online in minutes. Instant confirmation and flexible cancellation policies.</p>
                 </div>
             </div>
-
-            <!-- Manang -->
-            <div class="destination-box">
-                <img src="assets/images/manang.jpg" alt="Manang"
-                    style="width: 100%; height: 200px; object-fit: cover;">
-                <div style="padding: 20px;">
-                    <h4 style="font-size: 20px; margin-bottom: 10px;">Manang</h4>
-                    <p style="color: #666; margin-bottom: 15px;">High altitude valley with stunning views</p>
-                    <a href="pages/destinations.html"
-                        style="color: #2563eb; font-weight: bold; text-decoration: none;">Learn More →</a>
-                </div>
-            </div>
-
-            <!-- Pokhara -->
-            <div class="destination-box">
-                <img src="assets/images/pokhara.jpg" alt="Pokhara"
-                    style="width: 100%; height: 200px; object-fit: cover;">
-                <div style="padding: 20px;">
-                    <h4 style="font-size: 20px; margin-bottom: 10px;">Pokhara</h4>
-                    <p style="color: #666; margin-bottom: 15px;">City of lakes with mountain views</p>
-                    <a href="pages/destinations.html"
-                        style="color: #2563eb; font-weight: bold; text-decoration: none;">Learn More →</a>
-                </div>
-            </div>
-
         </div>
     </section>
 
-    <!-- Our Services -->
-    <section style="padding: 50px 20px;">
-        <h3 style="text-align: center; font-size: 28px; margin-bottom: 30px;">Our Services</h3>
-        <div class="services-grid">
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2>🏔️ Popular Trekking & Adventure Destinations</h2>
+            <p class="subtitle">From world-famous base camps to hidden trails, explore Nepal with comfort and expert
+                guides.</p>
 
-            <div class="service-item">
-                <span style="font-size: 40px;">🚙</span>
-                <h4>Comfortable Vehicles</h4>
-                <p>Well-maintained jeeps and vans for your journey</p>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="🔍 Search destinations..."
+                    onkeyup="filterDestinations()">
             </div>
 
-            <div class="service-item">
-                <span style="font-size: 40px;">👨‍✈️</span>
-                <h4>Experienced Drivers</h4>
-                <p>Professional drivers who know the mountain roads</p>
+            <div id="destinationsList" class="destinations-grid">
+                <!-- Destinations will be dynamically inserted here -->
             </div>
-
-            <div class="service-item">
-                <span style="font-size: 40px;">💰</span>
-                <h4>Best Prices</h4>
-                <p>Affordable rates for all destinations</p>
-            </div>
-
-            <div class="service-item">
-                <span style="font-size: 40px;">🛡️</span>
-                <h4>Safe & Reliable</h4>
-                <p>Your safety is our priority</p>
-            </div>
-
         </div>
     </section>
 
-    <!-- Call to Action -->
-    <section style="background-color: #2563eb; color: white; padding: 60px 20px; text-align: center;">
-        <h3 style="font-size: 28px; margin-bottom: 15px;">Ready for Your Adventure?</h3>
-        <p style="font-size: 18px; margin-bottom: 30px;">Book your trip today and explore Nepal!</p>
-        <a href="pages/booking.html" class="cta-button">Book Now</a>
+    <!-- Vehicles Section -->
+    <section id="vehicles" class="vehicles">
+        <div class="container">
+            <h2>🚗 Available Vehicles</h2>
+            <p class="subtitle">Choose from our fleet of modern, well-maintained vehicles for your mountain adventure.
+            </p>
+
+            <div class="vehicle-filters">
+                <button class="filter-btn active" onclick="filterVehicles('all')">All</button>
+                <button class="filter-btn" onclick="filterVehicles('jeep')">Jeeps</button>
+                <button class="filter-btn" onclick="filterVehicles('van')">Vans</button>
+                <button class="filter-btn" onclick="filterVehicles('bus')">Buses</button>
+            </div>
+
+            <div id="vehiclesList" class="vehicles-grid">
+                <!-- Vehicles will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <div class="booking-card">
+                <h2>📝 Quick Booking</h2>
+                <form id="bookingForm">
+                    <div class="form-row">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="tel" placeholder="Phone Number" required>
+                        <input type="number" placeholder="Number of Travelers" min="1" required>
+                    </div>
+                    <div class="form-row">
+                        <select required>
+                            <option value="">Select Destination</option>
+                            <option value="everest">Everest Base Camp Trek</option>
+                            <option value="annapurna">Annapurna Circuit Trek</option>
+                            <option value="langtang">Langtang Valley Trek</option>
+                            <option value="manaslu">Manaslu Circuit Trek</option>
+                            <option value="mustang">Upper Mustang Trek</option>
+                            <option value="gokyo">Gokyo Lakes Trek</option>
+                            <option value="poonhill">Poon Hill & Ghorepani Trek</option>
+                            <option value="abc">Annapurna Base Camp Trek</option>
+                        </select>
+                        <input type="date" required>
+                    </div>
+                    <textarea placeholder="Special Requests (Optional)" rows="3"></textarea>
+                    <button type="submit" class="btn btn-primary btn-large">Book Now 🚀</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="subtitle">Have questions? We're here to help!</p>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>📍 Location</h3>
+                    <p>Kathmandu, Nepal</p>
+                </div>
+                <div class="contact-card">
+                    <h3>📞 Phone</h3>
+                    <p>+977-1-4123456</p>
+                </div>
+                <div class="contact-card">
+                    <h3>📧 Email</h3>
+                    <p>info@travelhub.com</p>
+                </div>
+                <div class="contact-card">
+                    <h3>🕐 Hours</h3>
+                    <p>9 AM - 6 PM (Mon-Sat)</p>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
     </section>
 
     <!-- Footer -->
-    <footer style="background-color: #333; color: white; padding: 30px; text-align: center;">
-        <p>TravelHub &copy; 2026. All rights reserved.</p>
-        <p style="color: #999; margin-top: 10px;">Lakeside, Pokhara, Nepal | Phone: +977 9800000000</p>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>✈️ TravelHub</h4>
+                    <p>Your trusted travel partner for exploring the beautiful mountains of Nepal.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#vehicles">Vehicles</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">📘 Facebook</a>
+                        <a href="#">📷 Instagram</a>
+                        <a href="#">🐦 Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TravelHub. All rights reserved.</p>
+            </div>
+        </div>
     </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
+<a href="pages/booking.html" class="hero-button">Start Exploring →</a>
+</div>
+</section>
+
+<!-- About Section -->
+<section class="section" style="background: linear-gradient(180deg, #fff 0%, #f8fafc 100%);">
+    <h3 class="section-title">Welcome to TravelHub</h3>
+    <p class="section-subtitle">We provide safe and comfortable transportation to explore the beautiful mountains of
+        Nepal. Our jeeps and vans are ready to take you on an unforgettable journey.</p>
+</section>
+
+<!-- Featured Destinations -->
+<section class="section" style="background: var(--gray-50);">
+    <h3 class="section-title">Popular Destinations</h3>
+    <p class="section-subtitle">Discover the most breathtaking places Nepal has to offer</p>
+    <div class="destination-grid">
+
+        <!-- Mustang -->
+        <div class="destination-box">
+            <img src="assets/images/mustang.jpg" alt="Mustang">
+            <div>
+                <h4>Mustang</h4>
+                <p>Ancient kingdom with beautiful mountains and monasteries</p>
+                <a href="pages/destinations.html">Learn More →</a>
+            </div>
+        </div>
+
+        <!-- Manang -->
+        <div class="destination-box">
+            <img src="assets/images/manang.jpg" alt="Manang">
+            <div>
+                <h4>Manang</h4>
+                <p>High altitude valley with stunning mountain views</p>
+                <a href="pages/destinations.html">Learn More →</a>
+            </div>
+        </div>
+
+        <!-- Pokhara -->
+        <div class="destination-box">
+            <img src="assets/images/pokhara.jpg" alt="Pokhara">
+            <div>
+                <h4>Pokhara</h4>
+                <p>City of lakes with breathtaking mountain views</p>
+                <a href="pages/destinations.html">Learn More →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Our Services -->
+<section class="section">
+    <h3 class="section-title">Our Services</h3>
+    <p class="section-subtitle">Everything you need for an unforgettable journey</p>
+    <div class="services-grid">
+
+        <div class="service-item">
+            <span>🚙</span>
+            <h4>Comfortable Vehicles</h4>
+            <p>Well-maintained jeeps and vans for your journey</p>
+        </div>
+
+        <div class="service-item">
+            <span>👨‍✈️</span>
+            <h4>Experienced Drivers</h4>
+            <p>Professional drivers who know the mountain roads</p>
+        </div>
+
+        <div class="service-item">
+            <span>💰</span>
+            <h4>Best Prices</h4>
+            <p>Affordable rates for all destinations</p>
+        </div>
+
+        <div class="service-item">
+            <span>🛡️</span>
+            <h4>Safe & Reliable</h4>
+            <p>Your safety is our top priority always</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="cta-section">
+    <h3>Ready for Your Adventure?</h3>
+    <p>Book your trip today and explore the beauty of Nepal!</p>
+    <a href="pages/booking.html" class="cta-button">Book Now →</a>
+</section>
+
+<!-- Footer -->
+<footer class="footer-modern">
+    <div class="footer-content">
+        <div class="footer-brand">✈️ TravelHub</div>
+        <p>Lakeside, Pokhara, Nepal</p>
+        <p>Phone: +977 9800000000</p>
+        <div class="footer-divider"></div>
+        <p class="footer-copyright">© 2026 TravelHub. All rights reserved.</p>
+    </div>
+</footer>
 </body>
 
 </html>

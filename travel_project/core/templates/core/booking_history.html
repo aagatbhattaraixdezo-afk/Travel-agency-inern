@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+
+{% block title %}My Bookings - TravelHub{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h2>Your Bookings</h2>
+    <p>Track and manage your travel reservations</p>
+</section>
+
+<section class="section">
+    <div class="container">
+        {% if bookings %}
+            <div style="display: grid; gap: 1.5rem;">
+                {% for booking in bookings %}
+                <div class="card booking-card">
+                    <div class="card-content">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                            <div>
+                                <h4 style="font-size: 1.2rem; margin: 0 0 0.25rem 0;">
+                                    {% if booking.destination %}
+                                        {{ booking.destination.name }}
+                                    {% else %}
+                                        Destination TBA
+                                    {% endif %}
+                                </h4>
+                                <p style="color: var(--gray-500); margin: 0;">Booking ID: #{{ booking.id }}</p>
+                            </div>
+                            <span class="badge badge-{{ booking.status }}" style="padding: 0.5rem 1rem; border-radius: var(--radius);">
+                                {{ booking.get_status_display }}
+                            </span>
+                        </div>
+                        
+                        <div style="background: var(--gray-50); padding: 1rem; border-radius: var(--radius); margin: 1rem 0;">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem;">
+                                <div>
+                                    <p style="color: var(--gray-500); margin: 0 0 0.25rem; font-size: 0.9rem;">Travel Date</p>
+                                    <p style="margin: 0; font-weight: 600;">{{ booking.check_in_date }}</p>
+                                </div>
+                                <div>
+                                    <p style="color: var(--gray-500); margin: 0 0 0.25rem; font-size: 0.9rem;">Travelers</p>
+                                    <p style="margin: 0; font-weight: 600;">{{ booking.travelers }} person{{ booking.travelers|pluralize }}</p>
+                                </div>
+                                <div>
+                                    <p style="color: var(--gray-500); margin: 0 0 0.25rem; font-size: 0.9rem;">Total Cost</p>
+                                    <p style="margin: 0; font-weight: 600; color: var(--primary);">Rs. {{ booking.total_price|floatformat:0 }}</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div style="color: var(--gray-600); font-size: 0.9rem;">
+                            <p style="margin: 0.25rem 0;">📧 {{ booking.email }}</p>
+                            <p style="margin: 0.25rem 0;">📞 {{ booking.phone }}</p>
+                            {% if booking.special_requests %}
+                                <p style="margin: 0.25rem 0;">📝 <strong>Special Requests:</strong> {{ booking.special_requests|truncatewords:20 }}</p>
+                            {% endif %}
+                        </div>
+                        
+                        <p style="color: var(--gray-500); margin: 1rem 0 0; font-size: 0.85rem;">
+                            Booked on {{ booking.created_at|date:"M d, Y" }}
+                        </p>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div style="text-align: center; padding: 3rem;">
+                <h3>No bookings yet</h3>
+                <p style="color: var(--gray-500); margin-bottom: 1.5rem;">You haven't made any bookings yet.</p>
+                <a href="{% url 'booking' %}" class="btn btn-primary">Make Your First Booking</a>
+            </div>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+
+{% block title %}Book Your Trip - TravelHub{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h2>Book Your Trip</h2>
+    <p>Fill in the form below to start your adventure</p>
+</section>
+
+<section class="section">
+    <div class="container" style="max-width: 700px;">
+        <div class="card">
+            <div class="card-content" style="padding: 2.5rem;">
+                <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem;">Booking Details</h3>
+                <p style="color: var(--gray-500); margin-bottom: 2rem;">Fill in your travel information below</p>
+                
+                <form method="POST">
+                    {% csrf_token %}
+                    
+                    <!-- Destination -->
+                    <div class="form-group">
+                        <label class="form-label">Select Destination *</label>
+                        <select name="destination" class="form-input" required>
+                            <option value="">-- Choose a destination --</option>
+                            {% for dest in destinations %}
+                                <option value="{{ dest.id }}">{{ dest.name }} (Rs. {{ dest.price|floatformat:0 }})</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    
+                    <!-- Vehicle (Optional) -->
+                    <div class="form-group">
+                        <label class="form-label">Select Vehicle (Optional)</label>
+                        <select name="vehicle" class="form-input">
+                            <option value="">-- Optional: Choose a vehicle --</option>
+                            {% for vehicle in vehicles %}
+                                <option value="{{ vehicle.id }}">{{ vehicle.name }} (Rs. {{ vehicle.price_per_day|floatformat:0 }}/day)</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    
+                    <!-- Check-in Date -->
+                    <div class="form-group">
+                        <label class="form-label">Travel Date *</label>
+                        <input type="date" name="check_in_date" class="form-input" required>
+                    </div>
+                    
+                    <!-- Number of Travelers -->
+                    <div class="form-group">
+                        <label class="form-label">Number of Travelers *</label>
+                        <input type="number" name="travelers" class="form-input" min="1" value="1" required>
+                    </div>
+                    
+                    <!-- Phone -->
+                    <div class="form-group">
+                        <label class="form-label">Phone Number *</label>
+                        <input type="tel" name="phone" class="form-input" placeholder="Your phone number" required>
+                    </div>
+                    
+                    <!-- Special Requests -->
+                    <div class="form-group">
+                        <label class="form-label">Special Requests</label>
+                        <textarea name="special_requests" class="form-input" rows="4" placeholder="Any special requirements or requests?"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.75rem; font-size: 1rem;">Complete Booking</button>
+                </form>
+                
+                <p style="color: var(--gray-500); margin-top: 1.5rem; font-size: 0.9rem; text-align: center;">
+                    You will receive a confirmation email shortly after booking.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

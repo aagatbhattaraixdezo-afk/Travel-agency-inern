@@ -4,110 +4,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Book Now</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Book Now - TravelHub</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body class="bg-gray-50">
+<body>
     <!-- Navigation -->
-    <nav class="bg-blue-600 text-white p-4">
-        <div class="container mx-auto flex justify-between items-center">
-            <h1 class="text-2xl font-bold">TravelHub</h1>
-            <ul class="flex gap-6">
-                <li><a href="../index.html" class="hover:underline">Home</a></li>
-                <li><a href="destinations.html" class="hover:underline">Destinations</a></li>
-                <li><a href="vehicles.html" class="hover:underline">Vehicles</a></li>
-                <li><a href="booking.html" class="hover:underline">Book Now</a></li>
-                <li><a href="contact.html" class="hover:underline">Contact</a></li>
+    <nav class="nav-modern">
+        <div class="nav-container">
+            <h1 class="logo">✈️ TravelHub</h1>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="vehicles.html">Vehicles</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Page Title -->
-    <section class="bg-blue-600 text-white py-12 text-center">
-        <h2 class="text-4xl font-bold">Book Your Trip</h2>
-        <p class="text-xl mt-2">Fill the form below</p>
+    <section class="page-header">
+        <h2>Book Your Trip</h2>
+        <p>Fill in the form below to start your adventure</p>
     </section>
 
     <!-- Booking Form -->
-    <section class="container mx-auto py-12 px-4 max-w-2xl">
-        <div class="bg-white p-8 rounded-lg shadow">
-            <form>
-                <!-- Name -->
-                <div class="mb-4">
-                    <label class="block font-bold mb-2">Your Name</label>
-                    <input type="text" class="w-full border p-2 rounded" placeholder="Enter your name" required>
-                </div>
+    <section class="section">
+        <div class="container" style="max-width: 700px;">
+            <div class="card">
+                <div class="card-content" style="padding: 2.5rem;">
+                    <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--dark);">Booking
+                        Details</h3>
+                    <p style="color: var(--gray-500); margin-bottom: 2rem;">Please fill in all the required information
+                    </p>
+                    <form>
+                        <!-- Name -->
+                        <div class="form-group">
+                            <label class="form-label">Your Name *</label>
+                            <input type="text" class="form-input" placeholder="Enter your full name" required>
+                        </div>
 
-                <!-- Email -->
-                <div class="mb-4">
-                    <label class="block font-bold mb-2">Email</label>
-                    <input type="email" class="w-full border p-2 rounded" placeholder="Enter your email" required>
-                </div>
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label class="form-label">Email Address *</label>
+                            <input type="email" class="form-input" placeholder="Enter your email" required>
+                        </div>
 
-                <!-- Phone -->
-                <div class="mb-4">
-                    <label class="block font-bold mb-2">Phone Number</label>
-                    <input type="tel" class="w-full border p-2 rounded" placeholder="Enter your phone" required>
-                </div>
+                        <!-- Phone -->
+                        <div class="form-group">
+                            <label class="form-label">Phone Number *</label>
+                            <input type="tel" class="form-input" placeholder="Enter your phone number" required>
+                        </div>
 
-                <!-- Destination -->
-                <div class="mb-4">
-                    <label class="block font-bold mb-2">Select Destination</label>
-                    <select class="w-full border p-2 rounded" required>
-                        <option value="">Choose destination</option>
-                        <option value="mustang">Mustang</option>
-                        <option value="manang">Manang</option>
-                        <option value="langtang">Langtang</option>
-                        <option value="pokhara">Pokhara</option>
-                    </select>
-                </div>
+                        <!-- Destination -->
+                        <div class="form-group">
+                            <label class="form-label">Select Destination *</label>
+                            <select class="form-select" required>
+                                <option value="">Choose your destination</option>
+                                <option value="mustang">Mustang - Rs. 50,000</option>
+                                <option value="manang">Manang - Rs. 40,000</option>
+                                <option value="langtang">Langtang - Rs. 30,000</option>
+                                <option value="pokhara">Pokhara - Rs. 15,000</option>
+                            </select>
+                        </div>
 
-                <!-- Vehicle -->
-                <div class="mb-4">
-                    <label class="block font-bold mb-2">Select Vehicle</label>
-                    <select class="w-full border p-2 rounded" required>
-                        <option value="">Choose vehicle</option>
-                        <option value="jeep">4x4 Jeep</option>
-                        <option value="mahindra">Mahindra Jeep</option>
-                        <option value="hiace">Hiace Van</option>
-                        <option value="traveler">Traveler Van</option>
-                    </select>
-                </div>
+                        <!-- Vehicle -->
+                        <div class="form-group">
+                            <label class="form-label">Select Vehicle *</label>
+                            <select class="form-select" required>
+                                <option value="">Choose your vehicle</option>
+                                <option value="jeep">4x4 Jeep - Rs. 8,000/day</option>
+                                <option value="mahindra">Mahindra Jeep - Rs. 9,000/day</option>
+                                <option value="hiace">Hiace Van - Rs. 12,000/day</option>
+                                <option value="traveler">Traveler Van - Rs. 15,000/day</option>
+                            </select>
+                        </div>
 
-                <!-- Number of People -->
-                <div class="mb-4">
-                    <label class="block font-bold mb-2">Number of People</label>
-                    <input type="number" class="w-full border p-2 rounded" placeholder="How many people?" min="1"
-                        required>
-                </div>
+                        <!-- Number of People -->
+                        <div class="form-group">
+                            <label class="form-label">Number of Travelers *</label>
+                            <input type="number" class="form-input" placeholder="How many people?" min="1" required>
+                        </div>
 
-                <!-- Date -->
-                <div class="mb-4">
-                    <label class="block font-bold mb-2">Travel Date</label>
-                    <input type="date" class="w-full border p-2 rounded" required>
-                </div>
+                        <!-- Date -->
+                        <div class="form-group">
+                            <label class="form-label">Travel Date *</label>
+                            <input type="date" class="form-input" required>
+                        </div>
 
-                <!-- Message -->
-                <div class="mb-4">
-                    <label class="block font-bold mb-2">Additional Message</label>
-                    <textarea class="w-full border p-2 rounded" rows="4" placeholder="Any special requests?"></textarea>
-                </div>
+                        <!-- Message -->
+                        <div class="form-group">
+                            <label class="form-label">Additional Message</label>
+                            <textarea class="form-textarea" rows="4"
+                                placeholder="Any special requests or requirements?"></textarea>
+                        </div>
 
-                <!-- Submit Button -->
-                <button type="submit" class="w-full bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
-                    Submit Booking
-                </button>
-            </form>
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary btn-full"
+                            style="padding: 1rem; font-size: 1.1rem;">
+                            Submit Booking Request →
+                        </button>
+                    </form>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-8 mt-12">
-        <div class="container mx-auto px-4 text-center">
-            <p class="mb-2">TravelHub &copy; 2026. All rights reserved.</p>
-            <p class="text-gray-400">Lakeside, Pokhara, Nepal | Phone: +977 9800000000</p>
+    <footer class="footer-modern">
+        <div class="footer-content">
+            <div class="footer-brand">✈️ TravelHub</div>
+            <p>Lakeside, Pokhara, Nepal</p>
+            <p>Phone: +977 9800000000</p>
+            <div class="footer-divider"></div>
+            <p class="footer-copyright">© 2026 TravelHub. All rights reserved.</p>
         </div>
     </footer>
 </body>

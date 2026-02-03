@@ -1,0 +1,519 @@
+{% extends 'base.html' %} {% load static %} {% block title %}Home - TravelHub{%
+endblock %} {% block content %}
+<!-- Hero Section -->
+<section
+  class="hero-section"
+  style="
+    background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%, #06b6d4 200%);
+    color: white;
+    padding: 6rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  "
+>
+  <div
+    style="
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url(&quot;data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 320%22><path fill=%22%23ffffff%22 fill-opacity=%220.1%22 d=%22M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,165.3C1248,171,1344,149,1392,138.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z%22></path></svg>&quot;)
+        no-repeat bottom;
+      background-size: cover;
+      opacity: 0.3;
+    "
+  ></div>
+  <div
+    class="hero-overlay"
+    style="position: relative; z-index: 1; max-width: 900px; margin: 0 auto"
+  >
+    <h1
+      style="
+        font-size: 3.5rem;
+        font-weight: 800;
+        margin-bottom: 1.5rem;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      "
+    >
+      🏔️ Explore the Himalayas of Nepal
+    </h1>
+    <p style="font-size: 1.3rem; margin-bottom: 2.5rem; opacity: 0.95">
+      Trek through stunning mountain trails • Book comfortable jeep rides •
+      Experience local culture
+    </p>
+    <div
+      style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap"
+    >
+      {% if user.is_authenticated %}
+      <a
+        href="{% url 'destinations' %}"
+        class="hero-button"
+        style="
+          background: white;
+          color: #2563eb;
+          padding: 1rem 2.5rem;
+          border-radius: 50px;
+          font-weight: 600;
+          text-decoration: none;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+          transition: transform 0.3s;
+          display: inline-block;
+        "
+        >Explore Destinations →</a
+      >
+      <a
+        href="{% url 'vehicles' %}"
+        class="hero-button"
+        style="
+          background: rgba(255, 255, 255, 0.2);
+          color: white;
+          padding: 1rem 2.5rem;
+          border-radius: 50px;
+          font-weight: 600;
+          text-decoration: none;
+          border: 2px solid white;
+          transition: all 0.3s;
+          display: inline-block;
+        "
+        >View Jeeps & Vans</a
+      >
+      {% else %}
+      <a
+        href="{% url 'register' %}"
+        class="hero-button"
+        style="
+          background: white;
+          color: #2563eb;
+          padding: 1rem 2.5rem;
+          border-radius: 50px;
+          font-weight: 600;
+          text-decoration: none;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+          transition: transform 0.3s;
+          display: inline-block;
+        "
+        >Get Started →</a
+      >
+      <a
+        href="{% url 'login' %}"
+        class="hero-button"
+        style="
+          background: rgba(255, 255, 255, 0.2);
+          color: white;
+          padding: 1rem 2.5rem;
+          border-radius: 50px;
+          font-weight: 600;
+          text-decoration: none;
+          border: 2px solid white;
+          transition: all 0.3s;
+          display: inline-block;
+        "
+        >Sign In</a
+      >
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section
+  class="section"
+  style="
+    background: linear-gradient(180deg, #fff 0%, #f8fafc 100%);
+    padding: 5rem 2rem;
+  "
+>
+  <div class="container" style="max-width: 1200px; margin: 0 auto">
+    <h3
+      class="section-title"
+      style="text-align: center; font-size: 2.5rem; margin-bottom: 1rem"
+    >
+      Why Choose TravelHub?
+    </h3>
+    <p
+      class="section-subtitle"
+      style="
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 3rem;
+        color: #64748b;
+      "
+    >
+      Your trusted partner for Himalayan adventures. We provide premium jeep
+      rentals, guided trekking expeditions, and comfortable transportation to
+      Nepal's most stunning destinations.
+    </p>
+    <div
+      style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        margin-top: 2.5rem;
+      "
+    >
+      <div
+        class="feature-card"
+        style="
+          background: white;
+          padding: 2rem;
+          border-radius: 16px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+          text-align: center;
+          transition: transform 0.3s;
+        "
+      >
+        <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem">
+          🚙
+        </div>
+        <h4 style="font-size: 1.3rem; font-weight: 600; margin-bottom: 0.75rem">
+          Jeep & Van Rentals
+        </h4>
+        <p style="color: #64748b; line-height: 1.6">
+          Modern 4WD jeeps and spacious vans for mountain terrain. Perfect for
+          group travel and family trips.
+        </p>
+      </div>
+      <div
+        class="feature-card"
+        style="
+          background: white;
+          padding: 2rem;
+          border-radius: 16px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+          text-align: center;
+          transition: transform 0.3s;
+        "
+      >
+        <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem">
+          🥾
+        </div>
+        <h4 style="font-size: 1.3rem; font-weight: 600; margin-bottom: 0.75rem">
+          Trekking Packages
+        </h4>
+        <p style="color: #64748b; line-height: 1.6">
+          Guided treks to Everest Base Camp, Annapurna Circuit, and more. All
+          equipment and permits included.
+        </p>
+      </div>
+      <div
+        class="feature-card"
+        style="
+          background: white;
+          padding: 2rem;
+          border-radius: 16px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+          text-align: center;
+          transition: transform 0.3s;
+        "
+      >
+        <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem">
+          🛡️
+        </div>
+        <h4 style="font-size: 1.3rem; font-weight: 600; margin-bottom: 0.75rem">
+          Safe & Reliable
+        </h4>
+        <p style="color: #64748b; line-height: 1.6">
+          Licensed drivers, insured vehicles, and 24/7 customer support for your
+          peace of mind.
+        </p>
+      </div>
+      <div
+        class="feature-card"
+        style="
+          background: white;
+          padding: 2rem;
+          border-radius: 16px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+          text-align: center;
+          transition: transform 0.3s;
+        "
+      >
+        <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem">
+          🗺️
+        </div>
+        <h4 style="font-size: 1.3rem; font-weight: 600; margin-bottom: 0.75rem">
+          Expert Local Guides
+        </h4>
+        <p style="color: #64748b; line-height: 1.6">
+          Experienced guides with deep knowledge of trails, culture, and hidden
+          gems of Nepal.
+        </p>
+      </div>
+      <div
+        class="feature-card"
+        style="
+          background: white;
+          padding: 2rem;
+          border-radius: 16px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+          text-align: center;
+          transition: transform 0.3s;
+        "
+      >
+        <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem">
+          ⭐
+        </div>
+        <h4 style="font-size: 1.3rem; font-weight: 600; margin-bottom: 0.75rem">
+          Best Value
+        </h4>
+        <p style="color: #64748b; line-height: 1.6">
+          Transparent pricing with no hidden fees. Get the best rates for
+          premium services.
+        </p>
+      </div>
+      <div
+        class="feature-card"
+        style="
+          background: white;
+          padding: 2rem;
+          border-radius: 16px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+          text-align: center;
+          transition: transform 0.3s;
+        "
+      >
+        <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem">
+          📞
+        </div>
+        <h4 style="font-size: 1.3rem; font-weight: 600; margin-bottom: 0.75rem">
+          Easy Booking
+        </h4>
+        <p style="color: #64748b; line-height: 1.6">
+          Book online in minutes. Instant confirmation and flexible cancellation
+          policies.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Destinations -->
+<section class="section" style="background: #f8fafc; padding: 5rem 2rem">
+  <div class="container" style="max-width: 1200px; margin: 0 auto">
+    <h3
+      class="section-title"
+      style="text-align: center; font-size: 2.5rem; margin-bottom: 1rem"
+    >
+      🏔️ Popular Trekking & Adventure Destinations
+    </h3>
+    <p
+      class="section-subtitle"
+      style="
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 3rem;
+        color: #64748b;
+      "
+    >
+      From world-famous base camps to hidden Himalayan trails, explore Nepal's
+      most breathtaking destinations with comfortable jeep access and expert
+      guides.
+    </p>
+    <div
+      class="grid-3"
+      style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 2rem;
+      "
+    >
+      {% for destination in destinations %}
+      <div
+        class="destination-card"
+        style="
+          background: white;
+          border-radius: 16px;
+          overflow: hidden;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+          transition:
+            transform 0.3s,
+            box-shadow 0.3s;
+        "
+      >
+        <div
+          class="destination-image"
+          style="
+            background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+            height: 220px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            position: relative;
+          "
+        >
+          <div style="font-size: 3.5rem; margin-bottom: 0.5rem">🏔️</div>
+          <div style="font-size: 1.2rem; text-align: center; padding: 0 1rem">
+            {{ destination.name }}
+          </div>
+          <div
+            style="
+              position: absolute;
+              top: 1rem;
+              right: 1rem;
+              background: rgba(255, 255, 255, 0.9);
+              color: #2563eb;
+              padding: 0.4rem 0.8rem;
+              border-radius: 20px;
+              font-size: 0.85rem;
+              font-weight: 600;
+            "
+          >
+            {{ destination.best_season }}
+          </div>
+        </div>
+        <div class="card-content" style="padding: 1.5rem">
+          <h4
+            class="card-title"
+            style="
+              font-size: 1.4rem;
+              font-weight: 700;
+              margin-bottom: 0.75rem;
+              color: #0f172a;
+            "
+          >
+            {{ destination.name }}
+          </h4>
+          <p
+            class="card-text"
+            style="color: #64748b; line-height: 1.6; margin-bottom: 1rem"
+          >
+            {{ destination.description|truncatewords:20 }}
+          </p>
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              gap: 1.5rem;
+              margin-bottom: 1rem;
+              flex-wrap: wrap;
+            "
+          >
+            <p
+              style="
+                color: #64748b;
+                font-size: 0.9rem;
+                display: flex;
+                align-items: center;
+                gap: 0.4rem;
+              "
+            >
+              ⏱️ <strong>{{ destination.duration }}</strong>
+            </p>
+            <p
+              style="
+                color: #10b981;
+                font-size: 0.9rem;
+                display: flex;
+                align-items: center;
+                gap: 0.4rem;
+              "
+            >
+              🚙 <strong>Jeep Access</strong>
+            </p>
+          </div>
+          <p
+            class="price"
+            style="
+              font-size: 1.5rem;
+              font-weight: 700;
+              color: #2563eb;
+              margin-bottom: 1rem;
+            "
+          >
+            Rs. {{ destination.price|floatformat:0 }}
+          </p>
+          <div style="display: flex; gap: 0.5rem">
+            <a
+              href="{% url 'booking' %}"
+              class="btn btn-small"
+              style="
+                flex: 1;
+                background: #2563eb;
+                color: white;
+                padding: 0.75rem 1rem;
+                border-radius: 8px;
+                text-align: center;
+                text-decoration: none;
+                font-weight: 600;
+                transition: background 0.3s;
+              "
+              >Book Trek</a
+            >
+            {% if user.is_authenticated %}
+            <a
+              href="{% url 'toggle_wishlist' destination.id %}"
+              class="btn btn-small btn-outline"
+              style="
+                background: white;
+                color: #2563eb;
+                padding: 0.75rem 1rem;
+                border: 2px solid #2563eb;
+                border-radius: 8px;
+                text-decoration: none;
+                transition: all 0.3s;
+              "
+              >❤️</a
+            >
+            {% endif %}
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <div style="text-align: center; margin-top: 3rem">
+      <a
+        href="{% url 'destinations' %}"
+        class="btn btn-primary"
+        style="
+          background: #2563eb;
+          color: white;
+          padding: 1rem 2.5rem;
+          border-radius: 50px;
+          text-decoration: none;
+          font-weight: 600;
+          display: inline-block;
+          box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+          transition: all 0.3s;
+        "
+        >View All Destinations →</a
+      >
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section
+  class="section"
+  style="background: var(--gradient-primary); color: white"
+>
+  <div class="container" style="text-align: center">
+    <h3 style="font-size: 2rem; margin-bottom: 1rem">
+      Ready for Your Next Adventure?
+    </h3>
+    <p style="font-size: 1.1rem; margin-bottom: 2rem">
+      Join thousands of happy travelers who have explored Nepal with us.
+    </p>
+    {% if user.is_authenticated %}
+    <a
+      href="{% url 'booking' %}"
+      class="btn"
+      style="background: white; color: #2563eb; padding: 0.75rem 2rem"
+      >Book Your Trip Now</a
+    >
+    {% else %}
+    <a
+      href="{% url 'register' %}"
+      class="btn"
+      style="background: white; color: #2563eb; padding: 0.75rem 2rem"
+      >Create Account & Book</a
+    >
+    {% endif %}
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Us - TravelHub{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h2>Get In Touch</h2>
+    <p>We'd love to hear from you</p>
+</section>
+
+<section class="section">
+    <div class="container" style="max-width: 900px;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem;">
+            <!-- Contact Info -->
+            <div>
+                <h3 style="font-size: 1.3rem; margin-bottom: 1.5rem;">Contact Information</h3>
+                
+                <div class="contact-info-box">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📍</div>
+                    <h4>Address</h4>
+                    <p>Kathmandu, Nepal<br>District: Kathmandu Valley</p>
+                </div>
+                
+                <div class="contact-info-box">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📞</div>
+                    <h4>Phone</h4>
+                    <p>+977-1-4123456<br>+977-9841234567</p>
+                </div>
+                
+                <div class="contact-info-box">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📧</div>
+                    <h4>Email</h4>
+                    <p>info@travelhub.com<br>support@travelhub.com</p>
+                </div>
+                
+                <div class="contact-info-box">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">⏰</div>
+                    <h4>Business Hours</h4>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div>
+                <h3 style="font-size: 1.3rem; margin-bottom: 1.5rem;">Send us a Message</h3>
+                <form method="POST" class="contact-form">
+                    {% csrf_token %}
+                    
+                    <div class="form-group">
+                        <label class="form-label">Full Name *</label>
+                        <input type="text" name="name" class="form-input" placeholder="Your name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Email *</label>
+                        <input type="email" name="email" class="form-input" placeholder="Your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Subject *</label>
+                        <input type="text" name="subject" class="form-input" placeholder="How can we help?" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Message *</label>
+                        <textarea name="message" class="form-input" rows="5" placeholder="Your message..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.75rem;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

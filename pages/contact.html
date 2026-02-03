@@ -4,97 +4,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Contact Us - TravelHub</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body class="bg-gray-50">
+<body>
     <!-- Navigation -->
-    <nav class="bg-blue-600 text-white p-4">
-        <div class="container mx-auto flex justify-between items-center">
-            <h1 class="text-2xl font-bold">TravelHub</h1>
-            <ul class="flex gap-6">
-                <li><a href="../index.html" class="hover:underline">Home</a></li>
-                <li><a href="destinations.html" class="hover:underline">Destinations</a></li>
-                <li><a href="vehicles.html" class="hover:underline">Vehicles</a></li>
-                <li><a href="booking.html" class="hover:underline">Book Now</a></li>
-                <li><a href="contact.html" class="hover:underline">Contact</a></li>
+    <nav class="nav-modern">
+        <div class="nav-container">
+            <h1 class="logo">✈️ TravelHub</h1>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="vehicles.html">Vehicles</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Page Title -->
-    <section class="bg-blue-600 text-white py-12 text-center">
-        <h2 class="text-4xl font-bold">Contact Us</h2>
-        <p class="text-xl mt-2">We are here to help</p>
+    <section class="page-header">
+        <h2>Contact Us</h2>
+        <p>We're Here to Help You Plan Your Adventure</p>
     </section>
 
     <!-- Contact Info -->
-    <section class="container mx-auto py-12 px-4">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <section class="section">
+        <div class="container">
+            <div class="grid-2">
 
-            <!-- Contact Details -->
-            <div>
-                <h3 class="text-2xl font-bold mb-6">Get in Touch</h3>
-                <div class="bg-white p-6 rounded-lg shadow mb-6">
-                    <h4 class="font-bold mb-2">Office Address</h4>
-                    <p>Lakeside, Pokhara, Nepal</p>
+                <!-- Contact Details -->
+                <div>
+                    <h3 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--dark);">Get in
+                        Touch</h3>
+
+                    <div class="info-box">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <span style="font-size: 2rem;">📍</span>
+                            <div>
+                                <h4>Office Address</h4>
+                                <p>Lakeside, Pokhara, Nepal</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <span style="font-size: 2rem;">📞</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+977 9800000000</p>
+                                <p>+977 01-4444444</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <span style="font-size: 2rem;">✉️</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@travelhub.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <span style="font-size: 2rem;">🕒</span>
+                            <div>
+                                <h4>Office Hours</h4>
+                                <p>Sunday to Friday: 9 AM - 6 PM</p>
+                                <p>Saturday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="bg-white p-6 rounded-lg shadow mb-6">
-                    <h4 class="font-bold mb-2">Phone</h4>
-                    <p>+977 9800000000</p>
-                    <p>+977 01-4444444</p>
+
+                <!-- Contact Form -->
+                <div>
+                    <h3 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--dark);">Send
+                        Message</h3>
+                    <div class="card">
+                        <div class="card-content" style="padding: 2rem;">
+                            <form>
+                                <div class="form-group">
+                                    <label class="form-label">Your Name *</label>
+                                    <input type="text" class="form-input" placeholder="Enter your name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email Address *</label>
+                                    <input type="email" class="form-input" placeholder="Enter your email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Subject *</label>
+                                    <input type="text" class="form-input" placeholder="What's this about?" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Message *</label>
+                                    <textarea class="form-textarea" rows="5" placeholder="Write your message here..."
+                                        required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-full">
+                                    Send Message →
+                                </button>
+                            </form>
+                        </div>
+                    </div>
                 </div>
-                <div class="bg-white p-6 rounded-lg shadow mb-6">
-                    <h4 class="font-bold mb-2">Email</h4>
-                    <p>info@travelhub.com</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow">
-                    <h4 class="font-bold mb-2">Office Hours</h4>
-                    <p>Sunday to Friday: 9 AM - 6 PM</p>
-                    <p>Saturday: Closed</p>
-                </div>
+
             </div>
-
-            <!-- Contact Form -->
-            <div>
-                <h3 class="text-2xl font-bold mb-6">Send Message</h3>
-                <div class="bg-white p-6 rounded-lg shadow">
-                    <form>
-                        <div class="mb-4">
-                            <label class="block font-bold mb-2">Name</label>
-                            <input type="text" class="w-full border p-2 rounded" placeholder="Your name" required>
-                        </div>
-                        <div class="mb-4">
-                            <label class="block font-bold mb-2">Email</label>
-                            <input type="email" class="w-full border p-2 rounded" placeholder="Your email" required>
-                        </div>
-                        <div class="mb-4">
-                            <label class="block font-bold mb-2">Subject</label>
-                            <input type="text" class="w-full border p-2 rounded" placeholder="Subject" required>
-                        </div>
-                        <div class="mb-4">
-                            <label class="block font-bold mb-2">Message</label>
-                            <textarea class="w-full border p-2 rounded" rows="5" placeholder="Your message"
-                                required></textarea>
-                        </div>
-                        <button type="submit"
-                            class="w-full bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
-                            Send Message
-                        </button>
-                    </form>
-                </div>
-            </div>
-
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-8 mt-12">
-        <div class="container mx-auto px-4 text-center">
-            <p class="mb-2">TravelHub &copy; 2026. All rights reserved.</p>
-            <p class="text-gray-400">Lakeside, Pokhara, Nepal | Phone: +977 9800000000</p>
+    <footer class="footer-modern">
+        <div class="footer-content">
+            <div class="footer-brand">✈️ TravelHub</div>
+            <p>Lakeside, Pokhara, Nepal</p>
+            <p>Phone: +977 9800000000</p>
+            <div class="footer-divider"></div>
+            <p class="footer-copyright">© 2026 TravelHub. All rights reserved.</p>
         </div>
     </footer>
 </body>
