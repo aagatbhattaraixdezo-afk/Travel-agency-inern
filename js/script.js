@@ -3,6 +3,7 @@ const destinations = [
     {
         id: 1,
         name: 'Everest Base Camp Trek',
+        image: 'assets/images/hero-mountains.jpg',
         description: 'Experience the ultimate Himalayan adventure! Trek to the base of the world\'s highest peak through stunning landscapes, Sherpa villages, and ancient monasteries.',
         duration: '12-14 Days',
         season: 'Mar-May, Sep-Nov',
@@ -12,6 +13,7 @@ const destinations = [
     {
         id: 2,
         name: 'Annapurna Circuit Trek',
+        image: 'assets/images/manang.jpg',
         description: 'One of the world\'s best treks! Journey around the Annapurna massif through diverse landscapes from lush subtropical forests to high-altitude deserts.',
         duration: '15-18 Days',
         season: 'Mar-May, Oct-Nov',
@@ -21,6 +23,7 @@ const destinations = [
     {
         id: 3,
         name: 'Langtang Valley Trek',
+        image: 'assets/images/langtang.jpg',
         description: 'Discover the hidden gem close to Kathmandu! Trek through rhododendron forests, Tamang villages, and yak pastures with spectacular views of Langtang Lirung.',
         duration: '7-10 Days',
         season: 'Mar-May, Sep-Nov',
@@ -30,6 +33,7 @@ const destinations = [
     {
         id: 4,
         name: 'Manaslu Circuit Trek',
+        image: 'assets/images/hero-mountains.jpg',
         description: 'Off-the-beaten-path adventure around the world\'s 8th highest mountain! This challenging trek offers pristine mountain scenery and authentic cultural experiences.',
         duration: '14-16 Days',
         season: 'Sep-Nov, Mar-May',
@@ -39,6 +43,7 @@ const destinations = [
     {
         id: 5,
         name: 'Upper Mustang Trek',
+        image: 'assets/images/mustang.jpg',
         description: 'Step into the forbidden kingdom! Trek through the arid Trans-Himalayan region with its unique Tibetan culture, ancient cave dwellings, and medieval walled city.',
         duration: '10-12 Days',
         season: 'Year-round',
@@ -48,6 +53,7 @@ const destinations = [
     {
         id: 6,
         name: 'Gokyo Lakes Trek',
+        image: 'assets/images/hero-mountains.jpg',
         description: 'Alternative Everest region trek with stunning turquoise lakes! Climb Gokyo Ri for panoramic views of four 8,000m peaks including Everest, Lhotse, Makalu, and Cho Oyu.',
         duration: '11-13 Days',
         season: 'Mar-May, Oct-Nov',
@@ -57,6 +63,7 @@ const destinations = [
     {
         id: 7,
         name: 'Poon Hill & Ghorepani Trek',
+        image: 'assets/images/pokhara.jpg',
         description: 'Perfect introduction to Himalayan trekking! Short but spectacular trek offering sunrise views over Annapurna and Dhaulagiri ranges from Poon Hill.',
         duration: '4-5 Days',
         season: 'Mar-May, Sep-Nov',
@@ -66,6 +73,7 @@ const destinations = [
     {
         id: 8,
         name: 'Annapurna Base Camp Trek',
+        image: 'assets/images/pokhara.jpg',
         description: 'Trek into the heart of the Annapurna Sanctuary! Walk through diverse landscapes from terraced fields to alpine meadows, surrounded by towering peaks.',
         duration: '7-10 Days',
         season: 'Mar-May, Sep-Nov',
@@ -142,8 +150,8 @@ function renderDestinations(data = destinations) {
     container.innerHTML = data.map(dest => `
         <div class="destination-card">
             <div class="destination-image">
-                <div>🏔️</div>
-                <span>${dest.name}</span>
+                <img src="${dest.image || 'assets/images/hero-mountains.jpg'}" alt="${dest.name}">
+                <div class="destination-title">${dest.name}</div>
                 <div class="season-badge">${dest.season}</div>
             </div>
             <div class="card-content">
