@@ -227,10 +227,124 @@ function filterVehicles(type) {
     }
 }
 
+// Price Calculator
+function calculatePrice() {
+    const destSelect = document.querySelector('select[name="destination"]');
+    const vehicleSelect = document.querySelector('select[name="vehicle"]');
+    const peopleInput = document.querySelector('input[name="people"]');
+    const dateInput = document.querySelector('input[name="date"]');
+    const priceBox = document.getElementById('priceBreakdown');
+
+    if (!destSelect || !vehicleSelect || !peopleInput || !priceBox) return;
+
+    const destId = destSelect.value;
+    const vehicleId = vehicleSelect.value;
+    const numPeople = parseInt(peopleInput.value) || 0;
+    const travelDate = dateInput ? dateInput.value : '';
+
+    // Check if all required fields are filled
+    if (!destId || !vehicleId || !numPeople) {
+        priceBox.innerHTML = '<div class="price-empty">Select destination, vehicle, and number of people</div>';
+        return;
+    }
+
+    // Get destination and vehicle
+    const destination = destinations.find(d => d.id == destId);
+    const vehicle = vehicles.find(v => v.id == vehicleId);
+
+    // Calculate base prices
+    const trekPrice = destination.price;
+    const days = parseInt(destination.duration.match(/\d+/)[0]);
+    const vehiclePrice = vehicle.price * days;
+    const subtotal = trekPrice + vehiclePrice;
+
+    // Calculate discount
+    let discount = 0;
+    let discountText = '';
+
+    if (numPeople >= 10) {
+        discount = subtotal * 0.15;
+        discountText = 'Group Discount (10+ people) - 15%';
+    } else if (numPeople >= 5) {
+        discount = subtotal * 0.10;
+        discountText = 'Group Discount (5-9 people) - 10%';
+    }
+
+    // Check early bird discount (60+ days)
+    if (travelDate) {
+        const today = new Date();
+        const tripDate = new Date(travelDate);
+        const daysAhead = Math.floor((tripDate - today) / (1000 * 60 * 60 * 24));
+
+        if (daysAhead >= 60) {
+            const earlyDiscount = subtotal * 0.12;
+            discount += earlyDiscount;
+            discountText += (discountText ? ' + ' : '') + `Early Bird (${daysAhead} days) - 12%`;
+        }
+    }
+
+    const total = subtotal - discount;
+    const perPerson = total / numPeople;
+
+    // Display result
+    priceBox.innerHTML = `
+        <div class="price-box">
+            <h3>Price Breakdown</h3>
+            <div class="price-line">
+                <span>Trek Package:</span>
+                <span>Rs. ${trekPrice.toLocaleString()}</span>
+            </div>
+            <div class="price-line">
+                <span>Vehicle (${days} days):</span>
+                <span>Rs. ${vehiclePrice.toLocaleString()}</span>
+            </div>
+            <div class="price-line">
+                <span>Subtotal:</span>
+                <span>Rs. ${subtotal.toLocaleString()}</span>
+            </div>
+            ${discount > 0 ? `
+            <div class="price-line discount">
+                <span>${discountText}</span>
+                <span>- Rs. ${discount.toLocaleString('en-IN', { maximumFractionDigits: 0 })}</span>
+            </div>` : ''}
+            <div class="price-line total">
+                <span>Total:</span>
+                <span>Rs. ${total.toLocaleString('en-IN', { maximumFractionDigits: 0 })}</span>
+            </div>
+            <div class="price-line perperson">
+                <span>Per Person:</span>
+                <span>Rs. ${perPerson.toLocaleString('en-IN', { maximumFractionDigits: 0 })}</span>
+            </div>
+        </div>
+    `;
+}
+
 // Initialize
 document.addEventListener('DOMContentLoaded', () => {
     renderDestinations();
     renderVehicles();
+
+    // Setup booking form
+    const destSelect = document.querySelector('select[name="destination"]');
+    const vehicleSelect = document.querySelector('select[name="vehicle"]');
+
+    if (destSelect) {
+        destSelect.innerHTML = '<option value="">Choose destination</option>' +
+            destinations.map(d => `<option value="${d.id}">${d.name} - Rs. ${d.price.toLocaleString()}</option>`).join('');
+        destSelect.addEventListener('change', calculatePrice);
+    }
+
+    if (vehicleSelect) {
+        vehicleSelect.innerHTML = '<option value="">Choose vehicle</option>' +
+            vehicles.map(v => `<option value="${v.id}">${v.name} - Rs. ${v.price.toLocaleString()}/day</option>`).join('');
+        vehicleSelect.addEventListener('change', calculatePrice);
+    }
+
+    const peopleInput = document.querySelector('input[name="people"]');
+    const dateInput = document.querySelector('input[name="date"]');
+
+    if (peopleInput) peopleInput.addEventListener('input', calculatePrice);
+    if (dateInput) dateInput.addEventListener('change', calculatePrice);
 
     // Handle form submissions
     const bookingForm = document.getElementById('bookingForm');
@@ -239,6 +353,7 @@ document.addEventListener('DOMContentLoaded', () => {
             e.preventDefault();
             alert('Thank you for booking! Our team will contact you soon.');
             bookingForm.reset();
+            calculatePrice();
         });
     }
 

@@ -38,65 +38,65 @@
                         Details</h3>
                     <p style="color: var(--gray-500); margin-bottom: 2rem;">Please fill in all the required information
                     </p>
-                    <form>
+                    <form id="bookingForm">
                         <!-- Name -->
                         <div class="form-group">
                             <label class="form-label">Your Name *</label>
-                            <input type="text" class="form-input" placeholder="Enter your full name" required>
+                            <input type="text" class="form-input" name="name" placeholder="Enter your full name"
+                                required>
                         </div>
 
                         <!-- Email -->
                         <div class="form-group">
                             <label class="form-label">Email Address *</label>
-                            <input type="email" class="form-input" placeholder="Enter your email" required>
+                            <input type="email" class="form-input" name="email" placeholder="Enter your email" required>
                         </div>
 
                         <!-- Phone -->
                         <div class="form-group">
                             <label class="form-label">Phone Number *</label>
-                            <input type="tel" class="form-input" placeholder="Enter your phone number" required>
+                            <input type="tel" class="form-input" name="phone" placeholder="Enter your phone number"
+                                required>
                         </div>
 
                         <!-- Destination -->
                         <div class="form-group">
                             <label class="form-label">Select Destination *</label>
-                            <select class="form-select" required>
+                            <select class="form-select" name="destination" required>
                                 <option value="">Choose your destination</option>
-                                <option value="mustang">Mustang - Rs. 50,000</option>
-                                <option value="manang">Manang - Rs. 40,000</option>
-                                <option value="langtang">Langtang - Rs. 30,000</option>
-                                <option value="pokhara">Pokhara - Rs. 15,000</option>
                             </select>
                         </div>
 
                         <!-- Vehicle -->
                         <div class="form-group">
                             <label class="form-label">Select Vehicle *</label>
-                            <select class="form-select" required>
+                            <select class="form-select" name="vehicle" required>
                                 <option value="">Choose your vehicle</option>
-                                <option value="jeep">4x4 Jeep - Rs. 8,000/day</option>
-                                <option value="mahindra">Mahindra Jeep - Rs. 9,000/day</option>
-                                <option value="hiace">Hiace Van - Rs. 12,000/day</option>
-                                <option value="traveler">Traveler Van - Rs. 15,000/day</option>
                             </select>
                         </div>
 
                         <!-- Number of People -->
                         <div class="form-group">
                             <label class="form-label">Number of Travelers *</label>
-                            <input type="number" class="form-input" placeholder="How many people?" min="1" required>
+                            <input type="number" class="form-input" name="people" placeholder="How many people?" min="1"
+                                required>
                         </div>
 
                         <!-- Date -->
                         <div class="form-group">
                             <label class="form-label">Travel Date *</label>
-                            <input type="date" class="form-input" required>
+                            <input type="date" class="form-input" name="date" required>
+                        </div>
+
+                        <!-- Price Calculator -->
+                        <div id="priceBreakdown">
+                            <div class="price-empty">Select destination, vehicle, and number of people</div>
                         </div>
 
                         <!-- Message -->
                         <div class="form-group">
                             <label class="form-label">Additional Message</label>
-                            <textarea class="form-textarea" rows="4"
+                            <textarea class="form-textarea" name="message" rows="4"
                                 placeholder="Any special requests or requirements?"></textarea>
                         </div>
 
@@ -121,6 +121,8 @@
             <p class="footer-copyright">© 2026 TravelHub. All rights reserved.</p>
         </div>
     </footer>
+
+    <script src="../js/script.js"></script>
 </body>
 
 </html>
